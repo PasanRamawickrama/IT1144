@@ -1,0 +1,139 @@
+*{box-sizing:border-box;
+  margin:0px;
+padding:0px;}
+.header-section{
+    display:flex;
+    justify-content:space-between;
+}
+.top-img{
+    
+    border:1px solid black;
+    border-radius:5px;
+}
+.logo-food{
+    padding:10px;
+}
+.nav-bar a{
+    text-decoration:none;
+    color:white;
+    padding:10px;
+}
+.navigation{
+    margin-top:20px;
+    padding:20px;
+    
+}
+.nav-bar{
+    justify-content:space-between;
+    padding:10px 10px;
+}
+.navbtw{
+    border:1px solid black;
+    border-radius:5px;
+    width:30px;
+    height:20px;
+    padding:3px;
+    background-color:orangered;
+}
+.header-section{
+    background-image:url(imagetea.jpg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    height:400spx;
+}
+.top{
+    color:white;
+}
+.top2{
+    color:yellow;
+}
+p{
+    color:antiquewhite;
+}
+.ex1{
+    background-color:rgb(38, 110, 38);
+    color:white;
+    border-radius:10px;
+    padding:5px;
+}
+.ex2{
+    background-color:none;
+    background:transparent;
+    color:white;
+    border-radius:10px;
+    padding:5px;
+}
+.pl{
+    padding:50px;
+}
+.topicbtn{
+    padding:30px;
+    margin-bottom:60px;
+}
+.hero{
+    display:flex;
+    justify-content:space-between;
+
+}
+.about{
+    padding:10px;
+    margin-top:50px;
+    font-size:20px;
+}
+.about-topic{
+    color:green;
+}
+.hero55{
+    color:black;
+}
+.heroimg{
+    margin:100px;
+}
+.read{
+    background-color:rgb(39, 101, 39);
+    color:white;
+    border-radius:10px;
+    padding:10px;
+
+}
+.rice{
+
+    border-radius:10px;
+}
+.h3{
+    color:green;
+    padding:10px;
+}
+th{
+    background-color:green;
+    color:white;
+}
+h3{
+    color:green;
+    padding:20px;
+    font-size:30px;
+}
+table{
+    width:100%;
+    padding:opx;
+    margin:20px;
+    border:1px solid black;
+    border-collapse:collapse;
+}
+.gellary{
+    margin-lef
+
+}
+
+.login{
+    border:1px solid black;
+    border-radius:10px;
+}
+.part2{
+    display:flex;
+    justify-content:space-between;
+}
+h2{
+    color:green;
+}
