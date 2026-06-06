@@ -1,0 +1,87 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>
+            star.page
+        </title>
+        <link rel="stylesheet" href="star.css">
+    </head>
+<body>
+
+<header>
+    <div class="navigation">
+        <div class="topic">
+            PraRoz
+        </div>    
+        <div class="nav-bar">
+           <nav> 
+              <a href="#">HOME</a>
+              <a href="#">ABOUT</a>
+              <a href="#">SERVICE</a>
+              <a href="#">DESIGN</a>
+              <a href="#">CONTACT</a>
+            <nav>
+        </div>
+        <div>
+            <input type="text" class="search" placeholder="Search somothing"><button class="btnsearch">Search</button>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-sectionc">
+        <div class="hero1">
+        <h1 class="web"> Web Design &</h1>
+        <h1 class="site">Development</h1>
+        <h1 class="web"> Course</h1><br>
+        <p>Web Design is a specialiction od the desingn stream.They also use HTML,css,javascript
+        wysiwing edding software,mark up</p><br>
+        <button class="hero-btn">JOIN US</button></div>
+        </div>
+
+        <div class="login">
+            <form onsubmit="return valid()">
+                <center><h3>Login Here</h3><br>
+                    <h2 id="ferror" style="color:red;align-items:center"></h2>
+                <input type="text" placeholder="Entre the Email" class="femail"><br><br>
+                <input type="text" placeholder="Enter password Here"><br><br>
+                <button type="submit" class="loginbtn">Login</button><br>
+                <h4>Don,t Have an account?</h4>
+                <h4><a href="#">Sign up</a>  here</h4>
+                <h4><a href="#">log in with</a></center>
+            </form>
+        </div>
+    </div>   
+</section>    
+<script>
+function valid() {
+    // 1. Get the email input value and the error display element
+    var email = document.getElementById("femail").value.trim();
+    var errorElement = document.getElementById("ferror");
+
+    // 2. Clear any previous error messages
+    errorElement.innerHTML = "";
+
+    // 3. Regex pattern for email validation
+    var emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+    // 4. Check if the email field is empty
+    if (email === "") {
+        errorElement.innerHTML = "Please enter an email address.";
+        return false;
+    } 
+    // 5. Check if the email format is invalid (using ! to check for NO match)
+    else if (!emailPattern.test(email)) {
+        errorElement.innerHTML = "Please enter a valid email address.";
+        return false;
+    }
+
+    // If both checks pass, allow the form to submit
+    return true;
+}
+</script>
+  
+
+</body>
+
+</html>
