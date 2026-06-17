@@ -297,7 +297,7 @@ header .navbar {
 .contact-section .contact-form .form-input:focus {
   border-color:#f3961c;
 }
-.contact-section .contact-form .submit-button {
+#submit-button {
   padding: 10px 28px;
   outline: none;
   margin-top: 10px;
